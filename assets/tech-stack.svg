@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" fill="none">
+  <defs>
+    <linearGradient id="bgMat" x1="0" y1="0" x2="1200" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070514"/>
+      <stop offset="50%" stop-color="#0f0828"/>
+      <stop offset="100%" stop-color="#050b1c"/>
+    </linearGradient>
+    <linearGradient id="tileBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17103b" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0a0920" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="outerB" x1="0" y1="0" x2="1200" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="g" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="matClip">
+      <rect x="0" y="0" width="1200" height="390" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .cat { font-family: 'Cascadia Code', ui-monospace, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.8px; fill: #67e8f9; }
+    .lbl { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #f1f5f9; }
+    .sub { font-family: 'Cascadia Code', ui-monospace, monospace; font-size: 10px; fill: #94a3b8; }
+    .badge { font-family: 'Cascadia Code', ui-monospace, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.6px; }
+  </style>
+
+  <g clip-path="url(#matClip)">
+    <rect width="1200" height="390" fill="url(#bgMat)"/>
+
+    <!-- Faint background grid -->
+    <g stroke="#2e1e66" stroke-opacity="0.28" stroke-width="0.9">
+      <line x1="0" y1="64" x2="1200" y2="64"/>
+      <line x1="0" y1="226" x2="1200" y2="226"/>
+      <line x1="300" y1="0" x2="300" y2="390"/>
+      <line x1="600" y1="0" x2="600" y2="390"/>
+      <line x1="900" y1="0" x2="900" y2="390"/>
+    </g>
+
+    <!-- Header bar -->
+    <rect x="0" y="0" width="1200" height="52" fill="#0d0723" fill-opacity="0.95"/>
+    <line x1="0" y1="52" x2="1200" y2="52" stroke="#3b2a78" stroke-width="1"/>
+    <rect x="-260" y="50.5" width="260" height="3" fill="url(#beam)">
+      <animate attributeName="x" values="-260;1200" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="30" cy="26" r="5" fill="#fbbf24" filter="url(#g)">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="46" y="31" font-family="'Cascadia Code', ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#e2e8f0">TECH STACK MATRIX // CORE CAPABILITIES</text>
+    <text x="1168" y="31" text-anchor="end" font-family="'Cascadia Code', ui-monospace, monospace" font-size="11" fill="#bae6fd">WINTER 2026 • FULL STACK • AI/ML</text>
+
+    <!-- ROW 1: FULL STACK & LANGUAGES -->
+    <text x="36" y="84" class="cat">▸ LANGUAGES &amp; FULL-STACK FRAMEWORKS</text>
+
+    <!-- Python -->
+    <g transform="translate(36, 98)">
+      <rect width="178" height="104" rx="14" fill="url(#tileBg)" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1.2"/>
+      <rect x="16" y="16" width="38" height="38" rx="10" fill="#06283d" stroke="#00f0ff" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="35" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" font-weight="800" fill="#00f0ff">Py</text>
+      <circle cx="156" cy="22" r="3" fill="#00f0ff"><animate attributeName="opacity" values="1;0.25;1" dur="2.1s" repeatCount="indefinite"/></circle>
+      <text x="66" y="33" class="lbl">Python</text>
+      <text x="66" y="49" class="sub">Core • AI • API</text>
+      <rect x="16" y="72" width="146" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="16" y="72" width="128" height="5" rx="2.5" fill="#00f0ff">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="2.6s" repeatCount="indefinite"/>
+      </rect>
+      <text x="16" y="92" class="badge" fill="#67e8f9">PRIMARY ENGINE</text>
+    </g>
+
+    <!-- Django -->
+    <g transform="translate(226, 98)">
+      <rect width="178" height="104" rx="14" fill="url(#tileBg)" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.2"/>
+      <rect x="16" y="16" width="38" height="38" rx="10" fill="#230c3d" stroke="#a855f7" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="35" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" font-weight="800" fill="#c084fc">Dj</text>
+      <circle cx="156" cy="22" r="3" fill="#a855f7"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="66" y="33" class="lbl">Django</text>
+      <text x="66" y="49" class="sub">DRF • ORM • Auth</text>
+      <rect x="16" y="72" width="146" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="16" y="72" width="120" height="5" rx="2.5" fill="#a855f7">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="2.9s" repeatCount="indefinite"/>
+      </rect>
+      <text x="16" y="92" class="badge" fill="#d8b4fe">BACKEND CORE</text>
+    </g>
+
+    <!-- React -->
+    <g transform="translate(416, 98)">
+      <rect width="178" height="104" rx="14" fill="url(#tileBg)" stroke="#3b82f6" stroke-opacity="0.6" stroke-width="1.2"/>
+      <rect x="16" y="16" width="38" height="38" rx="10" fill="#082042" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1"/>
+      <!-- Animated React atom -->
+      <g transform="translate(35,35)">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/>
+        <ellipse rx="11" ry="4.2" stroke="#38bdf8" stroke-width="1.2"/>
+        <ellipse rx="11" ry="4.2" transform="rotate(60)" stroke="#38bdf8" stroke-width="1.2"/>
+        <ellipse rx="11" ry="4.2" transform="rotate(120)" stroke="#38bdf8" stroke-width="1.2"/>
+        <circle r="2.2" fill="#00f0ff"/>
+      </g>
+      <text x="66" y="33" class="lbl">React</text>
+      <text x="66" y="49" class="sub">Hooks • SPA • UI</text>
+      <rect x="16" y="72" width="146" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="16" y="72" width="118" height="5" rx="2.5" fill="#38bdf8">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="2.5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="16" y="92" class="badge" fill="#93c5fd">FRONTEND UI</text>
+    </g>
+
+    <!-- JavaScript / TS -->
+    <g transform="translate(606, 98)">
+      <rect width="178" height="104" rx="14" fill="url(#tileBg)" stroke="#3b82f6" stroke-opacity="0.55" stroke-width="1.2"/>
+      <rect x="16" y="16" width="38" height="38" rx="10" fill="#122147" stroke="#60a5fa" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="35" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="800" fill="#60a5fa">JS</text>
+      <circle cx="156" cy="22" r="3" fill="#60a5fa"><animate attributeName="opacity" values="1;0.25;1" dur="2.7s" repeatCount="indefinite"/></circle>
+      <text x="66" y="33" class="lbl">JS / TS</text>
+      <text x="66" y="49" class="sub">ES6+ • Async</text>
+      <rect x="16" y="72" width="146" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="16" y="72" width="112" height="5" rx="2.5" fill="#3b82f6"/>
+      <text x="16" y="92" class="badge" fill="#93c5fd">WEB PLATFORM</text>
+    </g>
+
+    <!-- HTML/CSS/Tailwind -->
+    <g transform="translate(796, 98)">
+      <rect width="178" height="104" rx="14" fill="url(#tileBg)" stroke="#a855f7" stroke-opacity="0.5" stroke-width="1.2"/>
+      <rect x="16" y="16" width="38" height="38" rx="10" fill="#1d0d3d" stroke="#c084fc" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="35" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#c084fc">&lt;/&gt;</text>
+      <circle cx="156" cy="22" r="3" fill="#c084fc"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/></circle>
+      <text x="66" y="33" class="lbl">HTML &amp; CSS</text>
+      <text x="66" y="49" class="sub">Tailwind • UX</text>
+      <rect x="16" y="72" width="146" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="16" y="72" width="116" height="5" rx="2.5" fill="#c084fc"/>
+      <text x="16" y="92" class="badge" fill="#d8b4fe">RESPONSIVE</text>
+    </g>
+
+    <!-- REST / FastAPI -->
+    <g transform="translate(986, 98)">
+      <rect width="178" height="104" rx="14" fill="url(#tileBg)" stroke="#00f0ff" stroke-opacity="0.5" stroke-width="1.2"/>
+      <rect x="16" y="16" width="38" height="38" rx="10" fill="#062835" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="35" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#22d3ee">API</text>
+      <circle cx="156" cy="22" r="3" fill="#22d3ee"><animate attributeName="opacity" values="1;0.3;1" dur="1.9s" repeatCount="indefinite"/></circle>
+      <text x="66" y="33" class="lbl">REST APIs</text>
+      <text x="66" y="49" class="sub">FastAPI • JSON</text>
+      <rect x="16" y="72" width="146" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="16" y="72" width="114" height="5" rx="2.5" fill="#22d3ee"/>
+      <text x="16" y="92" class="badge" fill="#67e8f9">INTEGRATION</text>
+    </g>
+
+    <!-- ROW 2: AI / ML, DATA & DEVOPS -->
+    <text x="36" y="248" class="cat">▸ ARTIFICIAL INTELLIGENCE, DATA &amp; DEVOPS</text>
+
+    <!-- PyTorch -->
+    <g transform="translate(36, 262)">
+      <rect width="178" height="104" rx="14" fill="url(#tileBg)" stroke="#a855f7" stroke-opacity="0.58" stroke-width="1.2"/>
+      <rect x="16" y="16" width="38" height="38" rx="10" fill="#2a0f44" stroke="#a855f7" stroke-opacity="0.65" stroke-width="1"/>
+      <circle cx="35" cy="36" r="8" stroke="#c084fc" stroke-width="2" fill="none"/>
+      <circle cx="39" cy="28" r="2.2" fill="#00f0ff"/>
+      <text x="66" y="33" class="lbl">PyTorch</text>
+      <text x="66" y="49" class="sub">CNNs • Training</text>
+      <rect x="16" y="72" width="146" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="16" y="72" width="122" height="5" rx="2.5" fill="#a855f7"/>
+      <text x="16" y="92" class="badge" fill="#d8b4fe">DEEP LEARNING</text>
+    </g>
+
+    <!-- TensorFlow -->
+    <g transform="translate(226, 262)">
+      <rect width="178" height="104" rx="14" fill="url(#tileBg)" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1.2"/>
+      <rect x="16" y="16" width="38" height="38" rx="10" fill="#06283d" stroke="#00f0ff" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="35" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="800" fill="#00f0ff">TF</text>
+      <text x="66" y="33" class="lbl">TensorFlow</text>
+      <text x="66" y="49" class="sub">Keras • Vision</text>
+      <rect x="16" y="72" width="146" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="16" y="72" width="114" height="5" rx="2.5" fill="#00f0ff"/>
+      <text x="16" y="92" class="badge" fill="#67e8f9">NEURAL NETS</text>
+    </g>
+
+    <!-- Scikit-learn & OpenCV -->
+    <g transform="translate(416, 262)">
+      <rect width="178" height="104" rx="14" fill="url(#tileBg)" stroke="#3b82f6" stroke-opacity="0.55" stroke-width="1.2"/>
+      <rect x="16" y="16" width="38" height="38" rx="10" fill="#0b2248" stroke="#60a5fa" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="35" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#60a5fa">CV</text>
+      <text x="66" y="33" class="lbl">OpenCV / ML</text>
+      <text x="66" y="49" class="sub">Sklearn • Imaging</text>
+      <rect x="16" y="72" width="146" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="16" y="72" width="110" height="5" rx="2.5" fill="#3b82f6"/>
+      <text x="16" y="92" class="badge" fill="#93c5fd">COMPUTER VISION</text>
+    </g>
+
+    <!-- NumPy / Pandas -->
+    <g transform="translate(606, 262)">
+      <rect width="178" height="104" rx="14" fill="url(#tileBg)" stroke="#a855f7" stroke-opacity="0.5" stroke-width="1.2"/>
+      <rect x="16" y="16" width="38" height="38" rx="10" fill="#1e0f40" stroke="#c084fc" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="35" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#c084fc">NP</text>
+      <text x="66" y="33" class="lbl">Data Stack</text>
+      <text x="66" y="49" class="sub">NumPy • Pandas</text>
+      <rect x="16" y="72" width="146" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="16" y="72" width="118" height="5" rx="2.5" fill="#c084fc"/>
+      <text x="16" y="92" class="badge" fill="#d8b4fe">ANALYTICS</text>
+    </g>
+
+    <!-- PostgreSQL / SQL -->
+    <g transform="translate(796, 262)">
+      <rect width="178" height="104" rx="14" fill="url(#tileBg)" stroke="#00f0ff" stroke-opacity="0.5" stroke-width="1.2"/>
+      <rect x="16" y="16" width="38" height="38" rx="10" fill="#062838" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="35" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#38bdf8">SQL</text>
+      <text x="66" y="33" class="lbl">Databases</text>
+      <text x="66" y="49" class="sub">Postgres • MySQL</text>
+      <rect x="16" y="72" width="146" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="16" y="72" width="108" height="5" rx="2.5" fill="#38bdf8"/>
+      <text x="16" y="92" class="badge" fill="#67e8f9">PERSISTENCE</text>
+    </g>
+
+    <!-- Git / Docker -->
+    <g transform="translate(986, 262)">
+      <rect width="178" height="104" rx="14" fill="url(#tileBg)" stroke="#3b82f6" stroke-opacity="0.55" stroke-width="1.2"/>
+      <rect x="16" y="16" width="38" height="38" rx="10" fill="#0d2244" stroke="#60a5fa" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="35" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#60a5fa">OPS</text>
+      <text x="66" y="33" class="lbl">Git &amp; Docker</text>
+      <text x="66" y="49" class="sub">CI/CD • Linux</text>
+      <rect x="16" y="72" width="146" height="5" rx="2.5" fill="#1e1b4b"/>
+      <rect x="16" y="72" width="104" height="5" rx="2.5" fill="#60a5fa"/>
+      <text x="16" y="92" class="badge" fill="#93c5fd">DEPLOYMENT</text>
+    </g>
+
+    <!-- Outer glowing frame -->
+    <rect x="1" y="1" width="1198" height="388" rx="20" stroke="url(#outerB)" stroke-width="1.5"/>
+  </g>
+</svg>

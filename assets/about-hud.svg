@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="310" viewBox="0 0 460 310" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="460" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b061d"/>
+      <stop offset="55%" stop-color="#11092b"/>
+      <stop offset="100%" stop-color="#071024"/>
+    </linearGradient>
+    <linearGradient id="frameGrad" x1="0" y1="0" x2="460" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="panelClip">
+      <rect x="2" y="2" width="456" height="306" rx="16"/>
+    </clipPath>
+    <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .title { font-family: 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace; font-size: 11px; fill: #94a3b8; letter-spacing: 1px; }
+    .code { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 13px; }
+    .kw { fill: #c084fc; font-weight: 600; }
+    .cls { fill: #38bdf8; font-weight: 600; }
+    .fn { fill: #67e8f9; }
+    .str { fill: #a7f3d0; }
+    .pun { fill: #94a3b8; }
+    .prop { fill: #e2e8f0; }
+    .num { fill: #60a5fa; }
+  </style>
+
+  <!-- Main Card -->
+  <rect x="2" y="2" width="456" height="306" rx="16" fill="url(#cardBg)" stroke="url(#frameGrad)" stroke-width="1.4"/>
+
+  <g clip-path="url(#panelClip)">
+    <!-- Subtle holographic grid -->
+    <g stroke="#3b2a78" stroke-opacity="0.22" stroke-width="0.8">
+      <line x1="0" y1="90" x2="460" y2="90"/>
+      <line x1="0" y1="150" x2="460" y2="150"/>
+      <line x1="0" y1="210" x2="460" y2="210"/>
+      <line x1="0" y1="270" x2="460" y2="270"/>
+      <line x1="115" y1="38" x2="115" y2="310"/>
+      <line x1="230" y1="38" x2="230" y2="310"/>
+      <line x1="345" y1="38" x2="345" y2="310"/>
+    </g>
+
+    <!-- Scanning beam -->
+    <rect x="0" y="-56" width="460" height="56" fill="url(#scanGrad)">
+      <animate attributeName="y" values="-56;320" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Top HUD bar -->
+    <rect x="2" y="2" width="456" height="38" fill="#0d0824" fill-opacity="0.92"/>
+    <line x1="2" y1="40" x2="458" y2="40" stroke="#3b2a78" stroke-width="1"/>
+    <circle cx="22" cy="21" r="4.5" fill="#ef4444" fill-opacity="0.9"/>
+    <circle cx="38" cy="21" r="4.5" fill="#f59e0b" fill-opacity="0.9"/>
+    <circle cx="54" cy="21" r="4.5" fill="#10b981" fill-opacity="0.9"/>
+    <text x="74" y="25" class="title">developer_profile.py</text>
+
+    <!-- Live pulse pill -->
+    <rect x="358" y="10" width="84" height="22" rx="11" fill="#06222c" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="372" cy="21" r="3.4" fill="#00f0ff" filter="url(#neon)">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="382" y="25" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#bae6fd">WINTER</text>
+
+    <!-- Code content -->
+    <g transform="translate(22, 68)">
+      <text x="0" y="0" class="code"><tspan class="kw">class</tspan> <tspan class="cls">Developer</tspan><tspan class="pun">:</tspan></text>
+      <text x="0" y="26" class="code"><tspan class="pun">    </tspan><tspan class="kw">def</tspan> <tspan class="fn">__init__</tspan><tspan class="pun">(</tspan><tspan class="prop">self</tspan><tspan class="pun">):</tspan></text>
+      <text x="0" y="52" class="code"><tspan class="prop">        self.name</tspan> <tspan class="pun">=</tspan> <tspan class="str">"Sravan Kumar Mukkera"</tspan></text>
+      <text x="0" y="78" class="code"><tspan class="prop">        self.role</tspan> <tspan class="pun">=</tspan> <tspan class="str">"Full Stack &amp; AI/ML"</tspan></text>
+      <text x="0" y="104" class="code"><tspan class="prop">        self.core</tspan> <tspan class="pun">=</tspan> <tspan class="pun">[</tspan><tspan class="str">"Python"</tspan><tspan class="pun">,</tspan> <tspan class="str">"Django"</tspan><tspan class="pun">,</tspan> <tspan class="str">"React"</tspan><tspan class="pun">]</tspan></text>
+      <text x="0" y="130" class="code"><tspan class="prop">        self.season</tspan> <tspan class="pun">=</tspan> <tspan class="str">"Winter 2026"</tspan></text>
+
+      <text x="0" y="164" class="code"><tspan class="pun">    </tspan><tspan class="kw">def</tspan> <tspan class="fn">build</tspan><tspan class="pun">(</tspan><tspan class="prop">self</tspan><tspan class="pun">,</tspan> <tspan class="prop">idea</tspan><tspan class="pun">):</tspan></text>
+      <text x="0" y="190" class="code"><tspan class="kw">        return</tspan> <tspan class="fn">deploy</tspan><tspan class="pun">(</tspan><tspan class="fn">scale</tspan><tspan class="pun">(</tspan><tspan class="fn">ai_power</tspan><tspan class="pun">(</tspan><tspan class="prop">idea</tspan><tspan class="pun">)))</tspan></text>
+    </g>
+
+    <!-- Subtle falling micro-snowflakes -->
+    <g fill="#e0f2fe" fill-opacity="0.55">
+      <circle cx="388" cy="60" r="1.6"><animate attributeName="cy" values="42;270" dur="5.8s" repeatCount="indefinite"/></circle>
+      <circle cx="426" cy="110" r="1.2"><animate attributeName="cy" values="42;270" begin="2.1s" dur="6.4s" repeatCount="indefinite"/></circle>
+      <circle cx="348" cy="145" r="1.4"><animate attributeName="cy" values="42;270" begin="3.8s" dur="6.0s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Bottom status terminal bar -->
+    <rect x="2" y="274" width="456" height="34" fill="#090518" fill-opacity="0.92"/>
+    <line x1="2" y1="274" x2="458" y2="274" stroke="#3b2a78" stroke-width="1"/>
+    <text x="20" y="295" font-family="ui-monospace, monospace" font-size="11" fill="#94a3b8">
+      <tspan fill="#00f0ff">&gt;&gt;</tspan> status: <tspan fill="#a7f3d0">open_to_collaborate</tspan>  |  stack: <tspan fill="#c084fc">ready</tspan>
+    </text>
+    <rect x="336" y="285" width="7" height="12" fill="#00f0ff">
+      <animate attributeName="opacity" values="1;0;1" dur="0.95s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Subtle rotating corner reticle -->
+    <g transform="translate(422, 240)">
+      <circle cx="0" cy="0" r="18" stroke="#a855f7" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="6 4">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="10" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="4 3">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="2.5" fill="#00f0ff"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#04040a"/>
+      <stop offset="48%" stop-color="#0d0622"/>
+      <stop offset="100%" stop-color="#04091a"/>
+    </linearGradient>
+    <radialGradient id="nebulaPurple" cx="35%" cy="40%" r="45%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#4c1d95" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#04040a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaCyan" cx="76%" cy="44%" r="40%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#3b82f6" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#04040a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleG" x1="60" y1="0" x2="620" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="45%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="holoGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17103a" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#071529" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="borderG" x1="0" y1="0" x2="1200" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="scanLine" x1="0" y1="0" x2="0" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="heroClip">
+      <rect x="0" y="0" width="1200" height="460" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Base backdrop -->
+    <rect width="1200" height="460" fill="url(#bg)"/>
+    <rect width="1200" height="460" fill="url(#nebulaPurple)"/>
+    <rect width="1200" height="460" fill="url(#nebulaCyan)"/>
+
+    <!-- Subtle perspective grid floor -->
+    <g stroke="#3b2a78" stroke-opacity="0.34" stroke-width="1">
+      <line x1="600" y1="315" x2="-120" y2="460"/>
+      <line x1="600" y1="315" x2="120" y2="460"/>
+      <line x1="600" y1="315" x2="320" y2="460"/>
+      <line x1="600" y1="315" x2="480" y2="460"/>
+      <line x1="600" y1="315" x2="600" y2="460"/>
+      <line x1="600" y1="315" x2="720" y2="460"/>
+      <line x1="600" y1="315" x2="880" y2="460"/>
+      <line x1="600" y1="315" x2="1080" y2="460"/>
+      <line x1="600" y1="315" x2="1320" y2="460"/>
+      <line x1="0" y1="340" x2="1200" y2="340"/>
+      <line x1="0" y1="378" x2="1200" y2="378"/>
+      <line x1="0" y1="422" x2="1200" y2="422"/>
+    </g>
+
+    <!-- Moving horizontal horizon wave -->
+    <line x1="0" y1="315" x2="1200" y2="315" stroke="#00f0ff" stroke-opacity="0.28" stroke-width="1">
+      <animate attributeName="y1" values="315;460" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="315;460" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0;0.45;0" dur="5s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- Global scanning beam -->
+    <rect x="0" y="-90" width="1200" height="90" fill="url(#scanLine)">
+      <animate attributeName="y" values="-90;470" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Floating holographic code scene (right half) with slow breathing zoom -->
+    <g transform="translate(880, 215)">
+      <animateTransform attributeName="transform" type="scale"
+                        values="1;1.035;1" dur="9s" repeatCount="indefinite" additive="sum"/>
+
+      <!-- Outer glowing orbits -->
+      <ellipse cx="0" cy="0" rx="190" ry="62" transform="rotate(-14)" stroke="#a855f7" stroke-opacity="0.48" stroke-width="1.4" stroke-dasharray="12 10">
+        <animate attributeName="stroke-dashoffset" values="0;88" dur="8s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="0" cy="0" rx="220" ry="76" transform="rotate(11)" stroke="#00f0ff" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="8 8">
+        <animate attributeName="stroke-dashoffset" values="80;0" dur="10s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <!-- Rotating wireframe holographic globe -->
+      <g filter="url(#glow)">
+        <circle cx="0" cy="0" r="108" fill="#07122a" fill-opacity="0.35" stroke="#00f0ff" stroke-width="1.5"/>
+        <ellipse cx="0" cy="0" rx="108" ry="34" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1"/>
+        <ellipse cx="0" cy="0" rx="108" ry="72" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+        <ellipse cx="0" cy="0" rx="34" ry="108" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.1">
+          <animate attributeName="rx" values="108;16;108" dur="8s" repeatCount="indefinite"/>
+        </ellipse>
+        <ellipse cx="0" cy="0" rx="72" ry="108" stroke="#00f0ff" stroke-opacity="0.5" stroke-width="1">
+          <animate attributeName="rx" values="16;108;16" dur="8s" repeatCount="indefinite"/>
+        </ellipse>
+        <line x1="-108" y1="0" x2="108" y2="0" stroke="#00f0ff" stroke-opacity="0.45" stroke-width="1"/>
+        <line x1="0" y1="-108" x2="0" y2="108" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1"/>
+        <!-- Core AI node -->
+        <circle cx="0" cy="0" r="10" fill="#00f0ff" fill-opacity="0.9">
+          <animate attributeName="r" values="8;13;8" dur="2.6s" repeatCount="indefinite"/>
+          <animate attributeName="fill" values="#00f0ff;#a855f7;#00f0ff" dur="4s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <!-- Floating tech badges orbiting -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-8;0,0" dur="4.2s" repeatCount="indefinite"/>
+        <rect x="-175" y="-128" width="96" height="32" rx="10" fill="#0c0820" fill-opacity="0.9" stroke="#00f0ff" stroke-width="1.2"/>
+        <text x="-127" y="-108" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#67e8f9">PYTHON</text>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,9;0,0" dur="4.8s" repeatCount="indefinite"/>
+        <rect x="86" y="-114" width="90" height="32" rx="10" fill="#0c0820" fill-opacity="0.9" stroke="#3b82f6" stroke-width="1.2"/>
+        <text x="131" y="-94" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#93c5fd">REACT</text>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-7;0,0" dur="5.2s" repeatCount="indefinite"/>
+        <rect x="-195" y="76" width="96" height="32" rx="10" fill="#0c0820" fill-opacity="0.9" stroke="#a855f7" stroke-width="1.2"/>
+        <text x="-147" y="96" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#d8b4fe">DJANGO</text>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,8;0,0" dur="3.9s" repeatCount="indefinite"/>
+        <rect x="92" y="82" width="96" height="32" rx="10" fill="#0c0820" fill-opacity="0.9" stroke="#00f0ff" stroke-width="1.2"/>
+        <text x="140" y="102" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#a5f3fc">AI / ML</text>
+      </g>
+    </g>
+
+    <!-- Floating holographic code card (back-center) -->
+    <g transform="translate(565, 290)">
+      <animateTransform attributeName="transform" type="translate" values="565,290;565,282;565,290" dur="6s" repeatCount="indefinite"/>
+      <rect x="0" y="0" width="218" height="106" rx="12" fill="url(#holoGlass)" stroke="#a855f7" stroke-opacity="0.7" stroke-width="1.2"/>
+      <circle cx="16" cy="15" r="3" fill="#00f0ff"/>
+      <circle cx="27" cy="15" r="3" fill="#a855f7"/>
+      <circle cx="38" cy="15" r="3" fill="#3b82f6"/>
+      <rect x="16" y="32" width="128" height="6" rx="3" fill="#00f0ff" fill-opacity="0.75">
+        <animate attributeName="width" values="10;128;128;10" dur="5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="28" y="48" width="154" height="6" rx="3" fill="#c084fc" fill-opacity="0.7"/>
+      <rect x="28" y="64" width="110" height="6" rx="3" fill="#60a5fa" fill-opacity="0.75"/>
+      <rect x="16" y="80" width="84" height="6" rx="3" fill="#34d399" fill-opacity="0.7"/>
+    </g>
+
+    <!-- Ambient glowing particles -->
+    <g fill="#00f0ff" filter="url(#glow)">
+      <circle cx="120" cy="80" r="2"><animate attributeName="cy" values="80;55;80" dur="4.5s" repeatCount="indefinite"/></circle>
+      <circle cx="480" cy="70" r="2.2" fill="#a855f7"><animate attributeName="cy" values="70;96;70" dur="5.2s" repeatCount="indefinite"/></circle>
+      <circle cx="660" cy="110" r="1.8"><animate attributeName="cy" values="110;85;110" dur="3.9s" repeatCount="indefinite"/></circle>
+      <circle cx="1115" cy="95" r="2.2" fill="#c084fc"><animate attributeName="cy" values="95;120;95" dur="4.8s" repeatCount="indefinite"/></circle>
+      <circle cx="1040" cy="340" r="2"><animate attributeName="cy" values="340;312;340" dur="5.4s" repeatCount="indefinite"/></circle>
+      <circle cx="290" cy="360" r="1.7" fill="#3b82f6"><animate attributeName="cy" values="360;336;360" dur="4.1s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Left hero content zone -->
+    <g transform="translate(68, 92)">
+      <!-- Eyebrow status pill -->
+      <rect x="0" y="0" width="290" height="30" rx="15" fill="#100829" fill-opacity="0.9" stroke="#00f0ff" stroke-opacity="0.6" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4" fill="#00f0ff" filter="url(#glow)">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="19" font-family="'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#bae6fd">WINTER 2026 • DIGITAL UNIVERSE</text>
+
+      <!-- Name -->
+      <text x="0" y="96" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="50" font-weight="900" letter-spacing="1" fill="#f8fafc">SRAVAN KUMAR</text>
+      <text x="0" y="148" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="50" font-weight="900" letter-spacing="1" fill="url(#titleG)" filter="url(#glow)">MUKKERA</text>
+
+      <!-- Gradient accent bar -->
+      <rect x="0" y="168" width="220" height="3.5" rx="2" fill="url(#titleG)"/>
+
+      <!-- Headline -->
+      <text x="0" y="206" font-family="'Segoe UI', system-ui, sans-serif" font-size="19" font-weight="600" fill="#e2e8f0">
+        Python Full Stack Developer  <tspan fill="#00f0ff">|</tspan>  AI &amp; ML Enthusiast
+      </text>
+      <text x="0" y="236" font-family="'Cascadia Code', ui-monospace, monospace" font-size="13" fill="#94a3b8">
+        github.com/sravankumar-mukkera
+      </text>
+
+      <!-- Bottom mini chips -->
+      <g transform="translate(0, 260)">
+        <rect x="0" y="0" width="128" height="28" rx="8" fill="#0d0a24" stroke="#3b82f6" stroke-opacity="0.7" stroke-width="1"/>
+        <text x="64" y="18" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#93c5fd">FULL STACK</text>
+
+        <rect x="140" y="0" width="122" height="28" rx="8" fill="#0d0a24" stroke="#a855f7" stroke-opacity="0.7" stroke-width="1"/>
+        <text x="201" y="18" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#d8b4fe">AI &amp; VISION</text>
+
+        <rect x="274" y="0" width="136" height="28" rx="8" fill="#0d0a24" stroke="#00f0ff" stroke-opacity="0.7" stroke-width="1"/>
+        <text x="342" y="18" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#67e8f9">DEEP LEARNING</text>
+      </g>
+    </g>
+
+    <!-- Gentle falling snowflakes -->
+    <g fill="#e0f2fe" fill-opacity="0.72">
+      <circle cx="96" cy="40" r="2.1"><animate attributeName="cy" values="-10;470" dur="8.5s" repeatCount="indefinite"/></circle>
+      <circle cx="240" cy="120" r="1.6"><animate attributeName="cy" values="-10;470" begin="1.4s" dur="9.2s" repeatCount="indefinite"/></circle>
+      <circle cx="420" cy="30" r="2.2"><animate attributeName="cy" values="-10;470" begin="2.8s" dur="8.0s" repeatCount="indefinite"/></circle>
+      <circle cx="620" cy="180" r="1.8"><animate attributeName="cy" values="-10;470" begin="0.9s" dur="9.6s" repeatCount="indefinite"/></circle>
+      <circle cx="810" cy="60" r="2.1"><animate attributeName="cy" values="-10;470" begin="3.6s" dur="8.4s" repeatCount="indefinite"/></circle>
+      <circle cx="1010" cy="140" r="1.9"><animate attributeName="cy" values="-10;470" begin="2.0s" dur="9.0s" repeatCount="indefinite"/></circle>
+      <circle cx="1140" cy="20" r="2.3"><animate attributeName="cy" values="-10;470" begin="4.2s" dur="8.8s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Twinkling warm gold holiday sparks -->
+    <g fill="#fbbf24" filter="url(#glow)">
+      <circle cx="180" cy="26" r="2.2"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.1s" repeatCount="indefinite"/></circle>
+      <circle cx="540" cy="24" r="2"><animate attributeName="opacity" values="1;0.3;1" dur="2.5s" repeatCount="indefinite"/></circle>
+      <circle cx="930" cy="28" r="2.2"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.3s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Outer frame -->
+    <rect x="1" y="1" width="1198" height="458" rx="22" stroke="url(#borderG)" stroke-width="1.6"/>
+  </g>
+</svg>
