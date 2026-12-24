@@ -12,16 +12,19 @@ sravankumar-mukkera/
 │   └── workflows/
 │       └── snake.yml                  # Daily GitHub Actions workflow for the contribution snake
 ├── assets/
-│   ├── hero-banner.gif                # Animated cinematic 3D hero banner (default)
-│   ├── hero-banner.svg                # Ultra-lightweight pure-vector animated SVG alternative
-│   ├── typing-intro.svg               # Animated typing introduction bar
-│   ├── divider.svg                    # Glowing neon cyan-to-purple section divider
-│   ├── about-hud.svg                  # Glassmorphic holographic code card for About Me
-│   ├── tech-stack.svg                 # Futuristic Technology Stack Matrix
-│   ├── project-civictrack.svg         # Animated showcase card — CivicTrack
-│   ├── project-airogs.svg             # Animated showcase card — AIROGS
-│   ├── project-deepside.svg           # Animated showcase card — Deep Side
-│   └── connect-banner.svg             # Animated 3D horizon closing banner
+│   ├── hero-banner.gif                # Live animated 3D Christmas hero GIF (default)
+│   ├── hero-banner.svg                # Pure-vector animated SVG alternative
+│   ├── christmas-lights.svg           # Full-width twinkling C9 Christmas lights garland
+│   ├── christmas-tree.svg             # Standalone animated Christmas tree with ornaments & gifts
+│   ├── santa-sleigh-divider.svg       # Animated Santa sleigh & Rudolph flying across the moon
+│   ├── typing-intro.svg               # Animated holiday typing introduction bar
+│   ├── divider.svg                    # Glowing crystalline snowflake divider
+│   ├── about-hud.svg                  # Cozy christmas_dev.py card with stockings & fairy lights
+│   ├── tech-stack.svg                 # Animated Tech Stack Matrix with Christmas lights
+│   ├── project-civictrack.svg         # Animated card — CivicTrack
+│   ├── project-airogs.svg             # Animated card — AIROGS (glaucoma_project)
+│   ├── project-deepside.svg           # Animated card — Deep Side (Drug-side-effect-prediction)
+│   └── connect-banner.svg             # Twin-tree Merry Christmas & Happy New Year 2027 finale
 ├── README.md                          # Main GitHub profile README
 └── SETUP.md                           # This setup guide
 ```

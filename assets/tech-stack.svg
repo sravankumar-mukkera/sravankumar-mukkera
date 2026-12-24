@@ -60,7 +60,15 @@
       <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
     <text x="46" y="31" font-family="'Cascadia Code', ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#e2e8f0">TECH STACK MATRIX // CORE CAPABILITIES</text>
-    <text x="1168" y="31" text-anchor="end" font-family="'Cascadia Code', ui-monospace, monospace" font-size="11" fill="#bae6fd">WINTER 2026 • FULL STACK • AI/ML</text>
+    <!-- Draped festive micro-lights across header -->
+    <g filter="url(#g)">
+      <circle cx="520" cy="26" r="3.4" fill="#ff3b5c"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.4s" repeatCount="indefinite"/></circle>
+      <circle cx="560" cy="26" r="3.4" fill="#fbbf24"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+      <circle cx="600" cy="26" r="3.4" fill="#22c55e"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" repeatCount="indefinite"/></circle>
+      <circle cx="640" cy="26" r="3.4" fill="#00f0ff"><animate attributeName="opacity" values="1;0.3;1" dur="1.7s" repeatCount="indefinite"/></circle>
+      <circle cx="680" cy="26" r="3.4" fill="#c084fc"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.3s" repeatCount="indefinite"/></circle>
+    </g>
+    <text x="1168" y="31" text-anchor="end" font-family="'Cascadia Code', ui-monospace, monospace" font-size="11" fill="#fef08a">CHRISTMAS 2026 • FULL STACK • AI/ML</text>
 
     <!-- ROW 1: FULL STACK & LANGUAGES -->
     <text x="36" y="84" class="cat">▸ LANGUAGES &amp; FULL-STACK FRAMEWORKS</text>
@@ -229,6 +237,14 @@
       <rect x="16" y="72" width="146" height="5" rx="2.5" fill="#1e1b4b"/>
       <rect x="16" y="72" width="104" height="5" rx="2.5" fill="#60a5fa"/>
       <text x="16" y="92" class="badge" fill="#93c5fd">DEPLOYMENT</text>
+    </g>
+
+    <!-- Gentle holiday snow overlay -->
+    <g fill="#ffffff" fill-opacity="0.45">
+      <circle cx="190" cy="60" r="1.8"><animate attributeName="cy" values="52;390" dur="7.5s" repeatCount="indefinite"/></circle>
+      <circle cx="495" cy="90" r="1.5"><animate attributeName="cy" values="52;390" begin="1.8s" dur="8.2s" repeatCount="indefinite"/></circle>
+      <circle cx="790" cy="70" r="1.9"><animate attributeName="cy" values="52;390" begin="3.4s" dur="7.0s" repeatCount="indefinite"/></circle>
+      <circle cx="1090" cy="100" r="1.6"><animate attributeName="cy" values="52;390" begin="0.9s" dur="8.6s" repeatCount="indefinite"/></circle>
     </g>
 
     <!-- Outer glowing frame -->

@@ -1,87 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" fill="none">
   <defs>
-    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#040814"/>
-      <stop offset="50%" stop-color="#11092b"/>
-      <stop offset="100%" stop-color="#041222"/>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#140c24"/>
+      <stop offset="100%" stop-color="#061918"/>
     </linearGradient>
-    <radialGradient id="auroraF" cx="50%" cy="22%" r="55%">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.28"/>
-      <stop offset="48%" stop-color="#34d399" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#040814" stop-opacity="0"/>
+    <radialGradient id="auroraF" cx="50%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="titleGrad" x1="220" y1="0" x2="980" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#bae6fd"/>
-      <stop offset="45%" stop-color="#fef3c7"/>
-      <stop offset="100%" stop-color="#c084fc"/>
+    <linearGradient id="titleGrad" x1="200" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="46%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ff6b81"/>
     </linearGradient>
-    <linearGradient id="gridLine" x1="0" y1="125" x2="0" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.1"/>
-    </linearGradient>
-    <clipPath id="footerClip"><rect x="0" y="0" width="1200" height="210" rx="18"/></clipPath>
-    <filter id="glowF" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+    <clipPath id="footerClip"><rect x="1" y="1" width="1198" height="238" rx="20"/></clipPath>
+    <filter id="glowF" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <style>
+      .tw1 { animation: tw 1.5s infinite ease-in-out 0s; }
+      .tw2 { animation: tw 1.8s infinite ease-in-out 0.5s; }
+      .tw3 { animation: tw 1.4s infinite ease-in-out 1.0s; }
+      @keyframes tw { 0%,100% { opacity: 0.3; } 50% { opacity: 1; } }
+    </style>
   </defs>
 
   <g clip-path="url(#footerClip)">
-    <rect width="1200" height="210" fill="url(#footerBg)"/>
-    <rect width="1200" height="210" fill="url(#auroraF)"/>
+    <rect width="1200" height="240" fill="url(#footerBg)"/>
+    <rect width="1200" height="240" fill="url(#auroraF)"/>
 
-    <!-- Perspective frosted winter grid floor -->
-    <g stroke="url(#gridLine)" stroke-width="1">
-      <line x1="600" y1="122" x2="0" y2="210"/><line x1="600" y1="122" x2="120" y2="210"/>
-      <line x1="600" y1="122" x2="260" y2="210"/><line x1="600" y1="122" x2="400" y2="210"/>
-      <line x1="600" y1="122" x2="520" y2="210"/><line x1="600" y1="122" x2="680" y2="210"/>
-      <line x1="600" y1="122" x2="800" y2="210"/><line x1="600" y1="122" x2="940" y2="210"/>
-      <line x1="600" y1="122" x2="1080" y2="210"/><line x1="600" y1="122" x2="1200" y2="210"/>
+    <!-- Draped top fairy lights string -->
+    <path d="M0,14 Q150,40 300,14 T600,14 T900,14 T1200,14" stroke="#14532d" stroke-width="3.5" fill="none"/>
+    <g filter="url(#glowF)">
+      <circle class="tw1" cx="75" cy="24" r="4.5" fill="#ff3b5c"/>
+      <circle class="tw2" cx="150" cy="27" r="4.5" fill="#fbbf24"/>
+      <circle class="tw3" cx="225" cy="24" r="4.5" fill="#22c55e"/>
+      <circle class="tw1" cx="375" cy="6" r="4.5" fill="#00f0ff"/>
+      <circle class="tw2" cx="450" cy="4" r="4.5" fill="#c084fc"/>
+      <circle class="tw3" cx="525" cy="6" r="4.5" fill="#fbbf24"/>
+      <circle class="tw1" cx="675" cy="24" r="4.5" fill="#ff3b5c"/>
+      <circle class="tw2" cx="750" cy="27" r="4.5" fill="#00f0ff"/>
+      <circle class="tw3" cx="825" cy="24" r="4.5" fill="#22c55e"/>
+      <circle class="tw1" cx="975" cy="6" r="4.5" fill="#fbbf24"/>
+      <circle class="tw2" cx="1050" cy="4" r="4.5" fill="#ff3b5c"/>
+      <circle class="tw3" cx="1125" cy="6" r="4.5" fill="#c084fc"/>
     </g>
 
-    <g stroke="#bae6fd" stroke-opacity="0.28" stroke-width="1">
-      <line x1="0" y1="130" x2="1200" y2="130">
-        <animate attributeName="y1" values="125;210" dur="3.8s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="125;210" dur="3.8s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-opacity" values="0;0.42;0.08" dur="3.8s" repeatCount="indefinite"/>
-      </line>
-      <line x1="0" y1="160" x2="1200" y2="160">
-        <animate attributeName="y1" values="125;210" begin="1.9s" dur="3.8s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="125;210" begin="1.9s" dur="3.8s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-opacity" values="0;0.42;0.08" begin="1.9s" dur="3.8s" repeatCount="indefinite"/>
-      </line>
+    <!-- Snowy ground band -->
+    <path d="M0,206 Q200,192 400,202 T800,198 T1200,204 L1200,240 L0,240 Z" fill="#e2e8f0" fill-opacity="0.92"/>
+    <path d="M0,218 Q240,208 480,218 T960,214 T1200,218 L1200,240 L0,240 Z" fill="#f8fafc"/>
+
+    <!-- Twin Animated Mini Christmas Trees (Left & Right) -->
+    <!-- Left Tree -->
+    <g transform="translate(116, 198)">
+      <rect x="-10" y="-12" width="20" height="22" fill="#78350f"/>
+      <polygon points="0,-78 -54,-10 54,-10" fill="#064e3b"/>
+      <polygon points="0,-108 -42,-42 42,-42" fill="#057a55"/>
+      <polygon points="0,-134 -28,-74 28,-74" fill="#10b981"/>
+      <polygon points="0,-148 4,-138 15,-138 6,-132 9,-122 0,-128 -9,-122 -6,-132 -15,-138 -4,-138" fill="#fbbf24" filter="url(#glowF)"/>
+      <circle class="tw1" cx="-18" cy="-30" r="4" fill="#ff3b5c" filter="url(#glowF)"/>
+      <circle class="tw2" cx="20" cy="-26" r="4" fill="#fbbf24" filter="url(#glowF)"/>
+      <circle class="tw3" cx="0" cy="-58" r="4" fill="#00f0ff" filter="url(#glowF)"/>
+      <circle class="tw1" cx="-16" cy="-64" r="3.5" fill="#fbbf24" filter="url(#glowF)"/>
+      <circle class="tw2" cx="16" cy="-86" r="3.5" fill="#ff3b5c" filter="url(#glowF)"/>
+      <circle class="tw3" cx="-8" cy="-92" r="3.5" fill="#c084fc" filter="url(#glowF)"/>
+      <!-- Mini gift -->
+      <rect x="26" y="-10" width="22" height="18" rx="2" fill="#dc2626"/>
+      <rect x="35" y="-10" width="4" height="18" fill="#fbbf24"/>
     </g>
 
-    <!-- Horizon beam -->
-    <line x1="0" y1="125" x2="1200" y2="125" stroke="#7dd3fc" stroke-opacity="0.58" stroke-width="1.2"/>
-
-    <!-- Falling gentle snowflakes -->
-    <g fill="#f0f9ff">
-      <circle cx="105" cy="20" r="2.2"><animate attributeName="cy" values="-6;216" dur="6.5s" repeatCount="indefinite"/></circle>
-      <circle cx="245" cy="60" r="1.6"><animate attributeName="cy" values="-6;216" begin="1.5s" dur="7.4s" repeatCount="indefinite"/></circle>
-      <circle cx="385" cy="10" r="2"><animate attributeName="cy" values="-6;216" begin="3.2s" dur="6.8s" repeatCount="indefinite"/></circle>
-      <circle cx="815" cy="40" r="2.1"><animate attributeName="cy" values="-6;216" begin="0.8s" dur="6.2s" repeatCount="indefinite"/></circle>
-      <circle cx="965" cy="80" r="1.7"><animate attributeName="cy" values="-6;216" begin="2.4s" dur="7.1s" repeatCount="indefinite"/></circle>
-      <circle cx="1105" cy="30" r="2.2"><animate attributeName="cy" values="-6;216" begin="4.1s" dur="6.6s" repeatCount="indefinite"/></circle>
+    <!-- Right Tree -->
+    <g transform="translate(1084, 198)">
+      <rect x="-10" y="-12" width="20" height="22" fill="#78350f"/>
+      <polygon points="0,-78 -54,-10 54,-10" fill="#064e3b"/>
+      <polygon points="0,-108 -42,-42 42,-42" fill="#057a55"/>
+      <polygon points="0,-134 -28,-74 28,-74" fill="#10b981"/>
+      <polygon points="0,-148 4,-138 15,-138 6,-132 9,-122 0,-128 -9,-122 -6,-132 -15,-138 -4,-138" fill="#fbbf24" filter="url(#glowF)"/>
+      <circle class="tw2" cx="-18" cy="-30" r="4" fill="#00f0ff" filter="url(#glowF)"/>
+      <circle class="tw3" cx="20" cy="-26" r="4" fill="#ff3b5c" filter="url(#glowF)"/>
+      <circle class="tw1" cx="0" cy="-58" r="4" fill="#fbbf24" filter="url(#glowF)"/>
+      <circle class="tw2" cx="-16" cy="-64" r="3.5" fill="#c084fc" filter="url(#glowF)"/>
+      <circle class="tw3" cx="16" cy="-86" r="3.5" fill="#fbbf24" filter="url(#glowF)"/>
+      <circle class="tw1" cx="-8" cy="-92" r="3.5" fill="#00f0ff" filter="url(#glowF)"/>
+      <!-- Mini gift -->
+      <rect x="-48" y="-10" width="22" height="18" rx="2" fill="#7c3aed"/>
+      <rect x="-39" y="-10" width="4" height="18" fill="#fde047"/>
     </g>
 
-    <!-- Twinkling fairy accent stars -->
-    <g fill="#fbbf24">
-      <circle cx="180" cy="46" r="2"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" repeatCount="indefinite"/></circle>
-      <circle cx="1020" cy="48" r="2"><animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
-      <circle cx="600" cy="24" r="2.5"><animate attributeName="opacity" values="0.4;1;0.4" dur="1.9s" repeatCount="indefinite"/></circle>
+    <!-- Gentle falling snow -->
+    <g fill="#ffffff">
+      <circle cx="240" cy="20" r="2.2"><animate attributeName="cy" values="-8;246" dur="6.2s" repeatCount="indefinite"/></circle>
+      <circle cx="380" cy="80" r="1.8"><animate attributeName="cy" values="-8;246" begin="1.3s" dur="7.1s" repeatCount="indefinite"/></circle>
+      <circle cx="540" cy="40" r="2.1"><animate attributeName="cy" values="-8;246" begin="2.5s" dur="6.5s" repeatCount="indefinite"/></circle>
+      <circle cx="710" cy="110" r="1.9"><animate attributeName="cy" values="-8;246" begin="0.8s" dur="6.9s" repeatCount="indefinite"/></circle>
+      <circle cx="880" cy="30" r="2.3"><animate attributeName="cy" values="-8;246" begin="3.2s" dur="6.0s" repeatCount="indefinite"/></circle>
+      <circle cx="960" cy="90" r="1.7"><animate attributeName="cy" values="-8;246" begin="1.9s" dur="7.4s" repeatCount="indefinite"/></circle>
     </g>
 
-    <text x="600" y="72" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="27" font-weight="800" letter-spacing="2.8" fill="url(#titleGrad)" filter="url(#glowF)">
-      WARM HOLIDAY WISHES &amp; HAPPY CODING
+    <!-- Closing Typography -->
+    <text x="600" y="96" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="31" font-weight="900" letter-spacing="2.4" fill="url(#titleGrad)" filter="url(#glowF)">
+      MERRY CHRISTMAS &amp; HAPPY NEW YEAR 2027
     </text>
-    <text x="600" y="102" text-anchor="middle" font-family="'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.4" fill="#cbd5e1">
-      Sravan Kumar Mukkera  •  Winter 2026 Edition  •  Let's Build 2027 Together
+    <text x="600" y="132" text-anchor="middle" font-family="'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.4" fill="#e2e8f0">
+      Sravan Kumar Mukkera  •  Python Full Stack  •  AI &amp; ML
     </text>
-    <text x="600" y="170" text-anchor="middle" font-family="'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#bae6fd" fill-opacity="0.9">
+    <text x="600" y="164" text-anchor="middle" font-family="'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.8" fill="#fef08a">
+      WISHING YOU JOY, PEACE &amp; BUG-FREE DEPLOYMENTS
+    </text>
+    <text x="600" y="226" text-anchor="middle" font-family="'Cascadia Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#0f172a" font-weight="700">
       THANK YOU FOR VISITING MY DIGITAL UNIVERSE
     </text>
 
-    <rect x="1" y="1" width="1198" height="208" rx="18" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="1" y="1" width="1198" height="238" rx="20" stroke="#fbbf24" stroke-opacity="0.6" stroke-width="1.8"/>
   </g>
 </svg>

@@ -73,6 +73,9 @@
       <text x="257" y="16" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#e9d5ff">Python</text>
     </g>
 
+    <!-- Festive mini corner twinkle bulbs -->
+    <circle cx="348" cy="24" r="3" fill="#22c55e"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="360" cy="24" r="3" fill="#fbbf24"><animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/></circle>
     <!-- Subtle frosted winter snowfall -->
     <g fill="#e0f2fe" fill-opacity="0.55">
       <circle cx="222" cy="36" r="1.6"><animate attributeName="cy" values="-6;256" dur="6.6s" repeatCount="indefinite"/></circle>

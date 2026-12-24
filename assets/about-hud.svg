@@ -1,118 +1,104 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="310" viewBox="0 0 460 310" fill="none">
   <defs>
     <linearGradient id="cardBg" x1="0" y1="0" x2="460" y2="310" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0b061d"/>
-      <stop offset="55%" stop-color="#11092b"/>
-      <stop offset="100%" stop-color="#071024"/>
+      <stop offset="0%" stop-color="#09071a"/>
+      <stop offset="55%" stop-color="#120a24"/>
+      <stop offset="100%" stop-color="#1c0d1e"/>
     </linearGradient>
+    <radialGradient id="hearthGlow" cx="50%" cy="100%" r="55%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#ef4444" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#09071a" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="frameGrad" x1="0" y1="0" x2="460" y2="310" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.75"/>
-      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.75"/>
+      <stop offset="0%" stop-color="#ff3b5c" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#fbbf24" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.8"/>
     </linearGradient>
-    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="56" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="panelClip">
-      <rect x="2" y="2" width="456" height="306" rx="16"/>
-    </clipPath>
+    <clipPath id="panelClip"><rect x="2" y="2" width="456" height="306" rx="16"/></clipPath>
     <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="2.5" result="b"/>
-      <feMerge>
-        <feMergeNode in="b"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <style>
+      .title { font-family: 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace; font-size: 11px; fill: #fef08a; letter-spacing: 0.8px; }
+      .code { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 13px; }
+      .kw { fill: #ff6b81; font-weight: 600; }
+      .cls { fill: #fde047; font-weight: 600; }
+      .fn { fill: #34d399; }
+      .str { fill: #bae6fd; }
+      .pun { fill: #94a3b8; }
+      .prop { fill: #f1f5f9; }
+      .sway { animation: sw 3.2s ease-in-out infinite; transform-origin: top center; }
+      @keyframes sw { 0%,100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
+      .fl { animation: flick 1.4s ease-in-out infinite alternate; }
+      @keyframes flick { 0% { opacity: 0.35; } 100% { opacity: 1; } }
+    </style>
   </defs>
 
-  <style>
-    .title { font-family: 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace; font-size: 11px; fill: #94a3b8; letter-spacing: 1px; }
-    .code { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 13px; }
-    .kw { fill: #c084fc; font-weight: 600; }
-    .cls { fill: #38bdf8; font-weight: 600; }
-    .fn { fill: #67e8f9; }
-    .str { fill: #a7f3d0; }
-    .pun { fill: #94a3b8; }
-    .prop { fill: #e2e8f0; }
-    .num { fill: #60a5fa; }
-  </style>
-
-  <!-- Main Card -->
-  <rect x="2" y="2" width="456" height="306" rx="16" fill="url(#cardBg)" stroke="url(#frameGrad)" stroke-width="1.4"/>
+  <rect x="2" y="2" width="456" height="306" rx="16" fill="url(#cardBg)" stroke="url(#frameGrad)" stroke-width="1.6"/>
 
   <g clip-path="url(#panelClip)">
-    <!-- Subtle holographic grid -->
-    <g stroke="#3b2a78" stroke-opacity="0.22" stroke-width="0.8">
-      <line x1="0" y1="90" x2="460" y2="90"/>
-      <line x1="0" y1="150" x2="460" y2="150"/>
-      <line x1="0" y1="210" x2="460" y2="210"/>
-      <line x1="0" y1="270" x2="460" y2="270"/>
-      <line x1="115" y1="38" x2="115" y2="310"/>
-      <line x1="230" y1="38" x2="230" y2="310"/>
-      <line x1="345" y1="38" x2="345" y2="310"/>
-    </g>
-
-    <!-- Scanning beam -->
-    <rect x="0" y="-56" width="460" height="56" fill="url(#scanGrad)">
-      <animate attributeName="y" values="-56;320" dur="5.5s" repeatCount="indefinite"/>
-    </rect>
+    <rect width="460" height="310" fill="url(#hearthGlow)"/>
 
     <!-- Top HUD bar -->
-    <rect x="2" y="2" width="456" height="38" fill="#0d0824" fill-opacity="0.92"/>
-    <line x1="2" y1="40" x2="458" y2="40" stroke="#3b2a78" stroke-width="1"/>
-    <circle cx="22" cy="21" r="4.5" fill="#ef4444" fill-opacity="0.9"/>
-    <circle cx="38" cy="21" r="4.5" fill="#f59e0b" fill-opacity="0.9"/>
-    <circle cx="54" cy="21" r="4.5" fill="#10b981" fill-opacity="0.9"/>
-    <text x="74" y="25" class="title">developer_profile.py</text>
+    <rect x="2" y="2" width="456" height="38" fill="#13081d" fill-opacity="0.95"/>
+    <line x1="2" y1="40" x2="458" y2="40" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="22" cy="21" r="4.5" fill="#ff3b5c"/>
+    <circle cx="38" cy="21" r="4.5" fill="#fbbf24"/>
+    <circle cx="54" cy="21" r="4.5" fill="#22c55e"/>
+    <text x="72" y="25" class="title">christmas_dev.py</text>
 
-    <!-- Live pulse pill -->
-    <rect x="358" y="10" width="84" height="22" rx="11" fill="#06222c" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1"/>
-    <circle cx="372" cy="21" r="3.4" fill="#00f0ff" filter="url(#neon)">
-      <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
-    </circle>
-    <text x="382" y="25" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#bae6fd">WINTER</text>
+    <!-- Mini draped top fairy lights inside card -->
+    <path d="M188,38 Q230,52 272,38 T356,38" stroke="#14532d" stroke-width="2" fill="none"/>
+    <circle class="fl" cx="206" cy="43" r="3.4" fill="#ff3b5c" filter="url(#neon)"/>
+    <circle class="fl" cx="230" cy="47" r="3.4" fill="#fbbf24" filter="url(#neon)" style="animation-delay:.3s"/>
+    <circle class="fl" cx="254" cy="43" r="3.4" fill="#00f0ff" filter="url(#neon)" style="animation-delay:.6s"/>
+    <circle class="fl" cx="294" cy="43" r="3.4" fill="#22c55e" filter="url(#neon)" style="animation-delay:.9s"/>
+    <circle class="fl" cx="318" cy="46" r="3.4" fill="#c084fc" filter="url(#neon)" style="animation-delay:1.2s"/>
+
+    <!-- Live holiday pill -->
+    <rect x="352" y="10" width="94" height="22" rx="11" fill="#2a0a14" stroke="#fbbf24" stroke-opacity="0.7" stroke-width="1"/>
+    <circle cx="366" cy="21" r="3.2" fill="#ff3b5c" filter="url(#neon)"><animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/></circle>
+    <text x="376" y="25" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#fef08a">HO HO HO</text>
 
     <!-- Code content -->
-    <g transform="translate(22, 68)">
-      <text x="0" y="0" class="code"><tspan class="kw">class</tspan> <tspan class="cls">Developer</tspan><tspan class="pun">:</tspan></text>
+    <g transform="translate(22, 82)">
+      <text x="0" y="0" class="code"><tspan class="kw">class</tspan> <tspan class="cls">SantaEngineer</tspan><tspan class="pun">:</tspan></text>
       <text x="0" y="26" class="code"><tspan class="pun">    </tspan><tspan class="kw">def</tspan> <tspan class="fn">__init__</tspan><tspan class="pun">(</tspan><tspan class="prop">self</tspan><tspan class="pun">):</tspan></text>
       <text x="0" y="52" class="code"><tspan class="prop">        self.name</tspan> <tspan class="pun">=</tspan> <tspan class="str">"Sravan Kumar Mukkera"</tspan></text>
       <text x="0" y="78" class="code"><tspan class="prop">        self.role</tspan> <tspan class="pun">=</tspan> <tspan class="str">"Full Stack &amp; AI/ML"</tspan></text>
-      <text x="0" y="104" class="code"><tspan class="prop">        self.core</tspan> <tspan class="pun">=</tspan> <tspan class="pun">[</tspan><tspan class="str">"Python"</tspan><tspan class="pun">,</tspan> <tspan class="str">"Django"</tspan><tspan class="pun">,</tspan> <tspan class="str">"React"</tspan><tspan class="pun">]</tspan></text>
-      <text x="0" y="130" class="code"><tspan class="prop">        self.season</tspan> <tspan class="pun">=</tspan> <tspan class="str">"Winter 2026"</tspan></text>
-
-      <text x="0" y="164" class="code"><tspan class="pun">    </tspan><tspan class="kw">def</tspan> <tspan class="fn">build</tspan><tspan class="pun">(</tspan><tspan class="prop">self</tspan><tspan class="pun">,</tspan> <tspan class="prop">idea</tspan><tspan class="pun">):</tspan></text>
-      <text x="0" y="190" class="code"><tspan class="kw">        return</tspan> <tspan class="fn">deploy</tspan><tspan class="pun">(</tspan><tspan class="fn">scale</tspan><tspan class="pun">(</tspan><tspan class="fn">ai_power</tspan><tspan class="pun">(</tspan><tspan class="prop">idea</tspan><tspan class="pun">)))</tspan></text>
+      <text x="0" y="104" class="code"><tspan class="prop">        self.stack</tspan> <tspan class="pun">=</tspan> <tspan class="pun">[</tspan><tspan class="str">"Python"</tspan><tspan class="pun">,</tspan> <tspan class="str">"Django"</tspan><tspan class="pun">,</tspan> <tspan class="str">"React"</tspan><tspan class="pun">]</tspan></text>
+      <text x="0" y="130" class="code"><tspan class="prop">        self.vibe</tspan> <tspan class="pun">=</tspan> <tspan class="str">"Merry Christmas 2026"</tspan></text>
+      <text x="0" y="162" class="code"><tspan class="pun">    </tspan><tspan class="kw">def</tspan> <tspan class="fn">deliver_gifts</tspan><tspan class="pun">(</tspan><tspan class="prop">self</tspan><tspan class="pun">):</tspan></text>
+      <text x="0" y="188" class="code"><tspan class="kw">        return</tspan> <tspan class="fn">ship_with_joy</tspan><tspan class="pun">(</tspan><tspan class="str">"AI + Web"</tspan><tspan class="pun">)</tspan></text>
     </g>
 
-    <!-- Subtle falling micro-snowflakes -->
-    <g fill="#e0f2fe" fill-opacity="0.55">
-      <circle cx="388" cy="60" r="1.6"><animate attributeName="cy" values="42;270" dur="5.8s" repeatCount="indefinite"/></circle>
-      <circle cx="426" cy="110" r="1.2"><animate attributeName="cy" values="42;270" begin="2.1s" dur="6.4s" repeatCount="indefinite"/></circle>
-      <circle cx="348" cy="145" r="1.4"><animate attributeName="cy" values="42;270" begin="3.8s" dur="6.0s" repeatCount="indefinite"/></circle>
+    <!-- Cute swaying Christmas stockings hanging at right -->
+    <g transform="translate(394, 40)" class="sway">
+      <rect x="-8" y="0" width="16" height="6" rx="2" fill="#f8fafc"/>
+      <path d="M-6,6 L6,6 L6,22 Q12,24 12,30 Q12,36 4,36 L-6,36 Q-8,36 -8,28 Z" fill="#dc2626"/>
+    </g>
+    <g transform="translate(426, 40)" class="sway" style="animation-delay:.7s">
+      <rect x="-7" y="0" width="14" height="5" rx="2" fill="#f8fafc"/>
+      <path d="M-5,5 L5,5 L5,19 Q10,21 10,26 Q10,31 3,31 L-5,31 Q-7,31 -7,24 Z" fill="#059669"/>
+    </g>
+
+    <!-- Falling snow flecks -->
+    <g fill="#f8fafc" fill-opacity="0.6">
+      <circle cx="340" cy="50" r="1.6"><animate attributeName="cy" values="42;270" dur="5.2s" repeatCount="indefinite"/></circle>
+      <circle cx="378" cy="120" r="1.4"><animate attributeName="cy" values="42;270" begin="1.7s" dur="6.1s" repeatCount="indefinite"/></circle>
+      <circle cx="430" cy="90" r="1.5"><animate attributeName="cy" values="42;270" begin="3.0s" dur="5.8s" repeatCount="indefinite"/></circle>
     </g>
 
     <!-- Bottom status terminal bar -->
-    <rect x="2" y="274" width="456" height="34" fill="#090518" fill-opacity="0.92"/>
-    <line x1="2" y1="274" x2="458" y2="274" stroke="#3b2a78" stroke-width="1"/>
-    <text x="20" y="295" font-family="ui-monospace, monospace" font-size="11" fill="#94a3b8">
-      <tspan fill="#00f0ff">&gt;&gt;</tspan> status: <tspan fill="#a7f3d0">open_to_collaborate</tspan>  |  stack: <tspan fill="#c084fc">ready</tspan>
+    <rect x="2" y="274" width="456" height="34" fill="#13081a" fill-opacity="0.94"/>
+    <line x1="2" y1="274" x2="458" y2="274" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="20" y="295" font-family="ui-monospace, monospace" font-size="11" fill="#e2e8f0">
+      <tspan fill="#fbbf24">&gt;&gt;</tspan> status: <tspan fill="#34d399">spreading_cheer</tspan>  |  bugs: <tspan fill="#ff6b81">0</tspan>
     </text>
-    <rect x="336" y="285" width="7" height="12" fill="#00f0ff">
-      <animate attributeName="opacity" values="1;0;1" dur="0.95s" repeatCount="indefinite"/>
+    <rect x="304" y="285" width="7" height="12" fill="#fbbf24">
+      <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
     </rect>
-
-    <!-- Subtle rotating corner reticle -->
-    <g transform="translate(422, 240)">
-      <circle cx="0" cy="0" r="18" stroke="#a855f7" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="6 4">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="0" cy="0" r="10" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="4 3">
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="8s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="0" cy="0" r="2.5" fill="#00f0ff"/>
-    </g>
   </g>
 </svg>
